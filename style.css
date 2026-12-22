@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: white;
+    color: black;
+    font-family: "AppleMyungjo", "Batang", serif;
+}
+
+.글자들 {
+    height: 100%;
+}
+
+.글자들 ol,
+.글자들 ul {
+    display: flex;
+    width: 240vw;
+    height: 100%;
+    padding: 0 3vw;
+    gap: 0.45vw;
+    list-style: none;
+}
+
+.글자들 li {
+    position: relative;
+    flex: 1 0 0;
+    min-width: 0;
+    height: 7vw;
+    margin-top: var(--top);
+    font-size: 1vw;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.08em;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    white-space: nowrap;
+    cursor: help;
+}
+
+.글자들 li:nth-child(13n + 1) { --top: 35vh; }
+.글자들 li:nth-child(13n + 2) { --top: 33vh; }
+.글자들 li:nth-child(13n + 3) { --top: 30vh; }
+.글자들 li:nth-child(13n + 4) { --top: 27vh; }
+.글자들 li:nth-child(13n + 5) { --top: 25vh; }
+.글자들 li:nth-child(13n + 6) { --top: 27vh; }
+.글자들 li:nth-child(13n + 7) { --top: 31vh; }
+.글자들 li:nth-child(13n + 8) { --top: 36vh; }
+.글자들 li:nth-child(13n + 9) { --top: 40vh; }
+.글자들 li:nth-child(13n + 10) { --top: 43vh; }
+.글자들 li:nth-child(13n + 11) { --top: 42vh; }
+.글자들 li:nth-child(13n + 12) { --top: 39vh; }
+.글자들 li:nth-child(13n) { --top: 37vh; }
+
+.글자들 li:nth-child(n + 27):nth-child(-n + 52) {
+    margin-top: calc(var(--top) + 3vh);
+}
+
+.글자들 li:nth-child(n + 53):nth-child(-n + 78) {
+    margin-top: calc(var(--top) - 2vh);
+}
+
+.글자들 li:nth-child(n + 79) {
+    margin-top: calc(var(--top) + 2vh);
+}
+
+.글자들 li::after {
+    content: var(--meaning);
+    position: absolute;
+    top: 7vw;
+    right: 0;
+    width: 100%;
+    height: 45vh;
+    font-size: 1vw;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.08em;
+    word-spacing: 0.5em;
+    white-space: pre;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.글자들 li:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media screen and (max-aspect-ratio: 8/5) {
+    .글자들 ol,
+    .글자들 ul {
+        width: 384vh;
+        padding: 0 4.8vh;
+        gap: 0.72vh;
+    }
+
+    .글자들 li {
+        height: 11.2vh;
+        font-size: 1.6vh;
+    }
+
+    .글자들 li::after {
+        top: 11.2vh;
+        font-size: 1.6vh;
+    }
+}
+
+.글자들 li:nth-child(1) { --meaning: "기억이나 의식이 희미한 모양"; }
+.글자들 li:nth-child(2) { --meaning: "간지러운 느낌이 자꾸 드는 모양"; }
+.글자들 li:nth-child(3) { --meaning: "개구리가 우는 소리"; }
+.글자들 li:nth-child(4) { --meaning: "고개를 이리저리 기울이는 모양"; }
+.글자들 li:nth-child(5) { --meaning: "가볍게 자꾸 흔들리는 모양"; }
+.글자들 li:nth-child(6) { --meaning: "이리저리 굽은 모양"; }
+.글자들 li:nth-child(7) { --meaning: "여러 군데가 굽이진 모양"; }
+.글자들 li:nth-child(8) { --meaning: "고개를 자꾸 기울여 보는 모양"; }
+.글자들 li:nth-child(9) { --meaning: "길고 가느다란 모양"; }
+.글자들 li:nth-child(10) { --meaning: "작게 자꾸 움직이는 모양"; }
+.글자들 li:nth-child(11) { --meaning: "표면이 거칠거나 성질이 날카로운 모양"; }
+.글자들 li:nth-child(12) { --meaning: "빛이 나타났다 사라지는 모양"; }
+.글자들 li:nth-child(13) { --meaning: "가볍고 힘차게 뛰는 모양"; }
+.글자들 li:nth-child(14) { --meaning: "높이 솟구쳐 자꾸 뛰는 모양"; }
+.글자들 li:nth-child(15) { --meaning: "구겨지고 접힌 모양"; }
+.글자들 li:nth-child(16) { --meaning: "구부러지고 굽은 모양"; }
+.글자들 li:nth-child(17) { --meaning: "때가 묻어 지저분한 모양"; }
+.글자들 li:nth-child(18) { --meaning: "느리고 굼뜨게 움직이는 모양"; }
+.글자들 li:nth-child(19) { --meaning: "눈을 천천히 감았다 뜨는 모양"; }
+.글자들 li:nth-child(20) { --meaning: "몸을 자꾸 구부리거나 비트는 모양"; }
+.글자들 li:nth-child(21) { --meaning: "고개를 자꾸 숙이는 모양"; }
+.글자들 li:nth-child(22) { --meaning: "가볍게 자꾸 나부끼는 모양"; }
+.글자들 li:nth-child(23) { --meaning: "혀나 긴 물체를 자꾸 내미는 모양"; }
+.글자들 li:nth-child(24) { --meaning: "물결이 부드럽게 크게 움직이는 모양"; }
+.글자들 li:nth-child(25) { --meaning: "느끼하고 메스꺼운 느낌이 드는 모양"; }
+.글자들 li:nth-child(26) { --meaning: "움직임이 느린 모양"; }
+.글자들 li:nth-child(27) { --meaning: "작은 것들이 촘촘히 붙은 모양"; }
+.글자들 li:nth-child(28) { --meaning: "매달린 물체가 가볍게 흔들리는 모양"; }
+.글자들 li:nth-child(29) { --meaning: "가늘고 긴 것이 매달려 있는 모양"; }
+.글자들 li:nth-child(30) { --meaning: "두껍게 덕이 져 붙어 있는 모양"; }
+.글자들 li:nth-child(31) { --meaning: "단단한 물체가 잇따라 흔들리며 나는 소리"; }
+.글자들 li:nth-child(32) { --meaning: "둥근 물체가 자꾸 굴러가는 모양"; }
+.글자들 li:nth-child(33) { --meaning: "둥글고 동그란 모양"; }
+.글자들 li:nth-child(34) { --meaning: "가볍게 떠서 움직이는 모양"; }
+.글자들 li:nth-child(35) { --meaning: "몸을 좌우로 흔들며 걷는 모양"; }
+.글자들 li:nth-child(36) { --meaning: "어깨나 몸이 자꾸 들리는 모양"; }
+.글자들 li:nth-child(37) { --meaning: "군데군데 성기게 떨어진 모양"; }
+.글자들 li:nth-child(38) { --meaning: "조금 따뜻한 느낌이 있는 모양"; }
+.글자들 li:nth-child(39) { --meaning: "시계 따위가 규칙적으로 내는 소리"; }
+.글자들 li:nth-child(40) { --meaning: "부드럽고 말랑한 모양"; }
+.글자들 li:nth-child(41) { --meaning: "표면이 거칠지 않고 매끄러운 모양"; }
+.글자들 li:nth-child(42) { --meaning: "표면이 부드럽고 매끄러운 모양"; }
+.글자들 li:nth-child(43) { --meaning: "결정을 못 하고 망설이는 모양"; }
+.글자들 li:nth-child(44) { --meaning: "눈을 크게 뜨고 멍하니 보는 모양"; }
+.글자들 li:nth-child(45) { --meaning: "연기나 김이 계속 피어오르는 모양"; }
+.글자들 li:nth-child(46) { --meaning: "부드럽고 무르게 느껴지는 모양"; }
+.글자들 li:nth-child(47) { --meaning: "구름이 뭉쳐 피어오르는 모양"; }
+.글자들 li:nth-child(48) { --meaning: "표면이 미끄럽고 매끈한 모양"; }
+.글자들 li:nth-child(49) { --meaning: "많은 것이 한데 모여 들끓는 모양"; }
+.글자들 li:nth-child(50) { --meaning: "몸이 자꾸 가늘게 떨리는 모양"; }
+.글자들 li:nth-child(51) { --meaning: "마른 것이 부서질 때 나는 소리나 느낌"; }
+.글자들 li:nth-child(52) { --meaning: "표면이 매끄럽고 윤기가 나는 모양"; }
+.글자들 li:nth-child(53) { --meaning: "빛이 자꾸 밝게 나타나는 모양"; }
+.글자들 li:nth-child(54) { --meaning: "소리 없이 환하게 웃는 모양"; }
+.글자들 li:nth-child(55) { --meaning: "팔다리를 내저으며 몸부림치는 모양"; }
+.글자들 li:nth-child(56) { --meaning: "강한 빛이 잇따라 번쩍이는 모양"; }
+.글자들 li:nth-child(57) { --meaning: "촉감이 부드럽고 보드라운 모양"; }
+.글자들 li:nth-child(58) { --meaning: "여러 곳이 볼록하게 솟은 모양"; }
+.글자들 li:nth-child(59) { --meaning: "작고 둥글게 솟아오른 모양"; }
+.글자들 li:nth-child(60) { --meaning: "갑자기 자꾸 튀어나오는 모양"; }
+.글자들 li:nth-child(61) { --meaning: "힘없이 비틀거리며 걷는 모양"; }
+.글자들 li:nth-child(62) { --meaning: "몸의 균형을 잃고 흔들리는 모양"; }
+.글자들 li:nth-child(63) { --meaning: "둥글게 자꾸 돌아가는 모양"; }
+.글자들 li:nth-child(64) { --meaning: "단단한 것이 문질러질 때 나는 소리"; }
+.글자들 li:nth-child(65) { --meaning: "끝이 날카롭게 솟은 모양"; }
+.글자들 li:nth-child(66) { --meaning: "무른 것이 눌리거나 찢어지는 소리"; }
+.글자들 li:nth-child(67) { --meaning: "곧지 않고 비뚤어진 모양"; }
+.글자들 li:nth-child(68) { --meaning: "끝이나 몸을 자꾸 내미는 모양"; }
+.글자들 li:nth-child(69) { --meaning: "가볍게 긁거나 써는 소리"; }
+.글자들 li:nth-child(70) { --meaning: "발걸음이 가볍고 조용한 모양"; }
+.글자들 li:nth-child(71) { --meaning: "바람에 가볍게 흔들리는 모양"; }
+.글자들 li:nth-child(72) { --meaning: "방긋방긋 부드럽게 웃는 모양"; }
+.글자들 li:nth-child(73) { --meaning: "여럿이 시끄럽게 떠드는 모양"; }
+.글자들 li:nth-child(74) { --meaning: "무늬나 빛깔이 고르지 않은 모양"; }
+.글자들 li:nth-child(75) { --meaning: "느리고 힘겹게 기어가는 모양"; }
+.글자들 li:nth-child(76) { --meaning: "표면이 작게 울퉁불퉁한 모양"; }
+.글자들 li:nth-child(77) { --meaning: "붉고 푸른 빛깔이 뒤섞인 모양"; }
+.글자들 li:nth-child(78) { --meaning: "표면이 고르지 않고 크게 솟은 모양"; }
+.글자들 li:nth-child(79) { --meaning: "기름이 끓거나 타는 소리"; }
+.글자들 li:nth-child(80) { --meaning: "주름이 잡혀 구겨진 모양"; }
+.글자들 li:nth-child(81) { --meaning: "무섭거나 망설여 몸을 움츠리는 모양"; }
+.글자들 li:nth-child(82) { --meaning: "끈기가 있어 자꾸 달라붙는 모양"; }
+.글자들 li:nth-child(83) { --meaning: "잔물결이 가볍게 흔들리는 모양"; }
+.글자들 li:nth-child(84) { --meaning: "단단한 물체가 부딪혀 나는 소리"; }
+.글자들 li:nth-child(85) { --meaning: "큰 물결이 자꾸 흔들리는 모양"; }
+.글자들 li:nth-child(86) { --meaning: "기침을 잇따라 하는 소리"; }
+.글자들 li:nth-child(87) { --meaning: "작은 물체가 타거나 부딪히는 소리"; }
+.글자들 li:nth-child(88) { --meaning: "탄력 있고 단단하게 느껴지는 모양"; }
+.글자들 li:nth-child(89) { --meaning: "지치거나 힘없이 걷는 모양"; }
+.글자들 li:nth-child(90) { --meaning: "무거운 발걸음을 내딛는 소리"; }
+.글자들 li:nth-child(91) { --meaning: "가볍게 자꾸 날리는 모양"; }
+.글자들 li:nth-child(92) { --meaning: "천이나 깃발이 크게 나부끼는 모양"; }
+.글자들 li:nth-child(93) { --meaning: "보드랍고 포근한 촉감의 모양"; }
+.글자들 li:nth-child(94) { --meaning: "가볍게 자꾸 뛰는 모양"; }
+.글자들 li:nth-child(95) { --meaning: "푹신하고 부드러운 모양"; }
+.글자들 li:nth-child(96) { --meaning: "물에 무거운 것이 빠지는 소리"; }
+.글자들 li:nth-child(97) { --meaning: "얇고 가벼운 것이 흔들리는 모양"; }
+.글자들 li:nth-child(98) { --meaning: "몸을 제대로 가누지 못하고 흔들리는 모양"; }
+.글자들 li:nth-child(99) { --meaning: "흰색이 군데군데 드러난 모양"; }
+.글자들 li:nth-child(100) { --meaning: "곁눈으로 슬쩍슬쩍 보는 모양"; }
